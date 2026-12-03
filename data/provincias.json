@@ -1,0 +1,305 @@
+[
+ {
+  "capital": "A Coruña",
+  "provincia": "A Coruña",
+  "lat": 43.3623,
+  "lon": -8.4115
+ },
+ {
+  "capital": "Vitoria-Gasteiz",
+  "provincia": "Álava",
+  "lat": 42.8467,
+  "lon": -2.6716
+ },
+ {
+  "capital": "Albacete",
+  "provincia": "Albacete",
+  "lat": 38.9943,
+  "lon": -1.8585
+ },
+ {
+  "capital": "Alicante",
+  "provincia": "Alicante",
+  "lat": 38.3452,
+  "lon": -0.481
+ },
+ {
+  "capital": "Almería",
+  "provincia": "Almería",
+  "lat": 36.8381,
+  "lon": -2.4597
+ },
+ {
+  "capital": "Oviedo",
+  "provincia": "Asturias",
+  "lat": 43.3614,
+  "lon": -5.8494
+ },
+ {
+  "capital": "Ávila",
+  "provincia": "Ávila",
+  "lat": 40.6564,
+  "lon": -4.6818
+ },
+ {
+  "capital": "Badajoz",
+  "provincia": "Badajoz",
+  "lat": 38.8794,
+  "lon": -6.9707
+ },
+ {
+  "capital": "Barcelona",
+  "provincia": "Barcelona",
+  "lat": 41.3874,
+  "lon": 2.1686
+ },
+ {
+  "capital": "Burgos",
+  "provincia": "Burgos",
+  "lat": 42.3439,
+  "lon": -3.6969
+ },
+ {
+  "capital": "Cáceres",
+  "provincia": "Cáceres",
+  "lat": 39.4753,
+  "lon": -6.3724
+ },
+ {
+  "capital": "Cádiz",
+  "provincia": "Cádiz",
+  "lat": 36.5271,
+  "lon": -6.2886
+ },
+ {
+  "capital": "Santander",
+  "provincia": "Cantabria",
+  "lat": 43.4623,
+  "lon": -3.81
+ },
+ {
+  "capital": "Castellón de la Plana",
+  "provincia": "Castellón",
+  "lat": 39.9864,
+  "lon": -0.0513
+ },
+ {
+  "capital": "Ciudad Real",
+  "provincia": "Ciudad Real",
+  "lat": 38.9848,
+  "lon": -3.9274
+ },
+ {
+  "capital": "Córdoba",
+  "provincia": "Córdoba",
+  "lat": 37.8882,
+  "lon": -4.7794
+ },
+ {
+  "capital": "Cuenca",
+  "provincia": "Cuenca",
+  "lat": 40.0704,
+  "lon": -2.1374
+ },
+ {
+  "capital": "Girona",
+  "provincia": "Girona",
+  "lat": 41.9794,
+  "lon": 2.8214
+ },
+ {
+  "capital": "Granada",
+  "provincia": "Granada",
+  "lat": 37.1773,
+  "lon": -3.5986
+ },
+ {
+  "capital": "Guadalajara",
+  "provincia": "Guadalajara",
+  "lat": 40.6328,
+  "lon": -3.1602
+ },
+ {
+  "capital": "San Sebastián",
+  "provincia": "Gipuzkoa",
+  "lat": 43.3183,
+  "lon": -1.9812
+ },
+ {
+  "capital": "Huelva",
+  "provincia": "Huelva",
+  "lat": 37.2614,
+  "lon": -6.9447
+ },
+ {
+  "capital": "Huesca",
+  "provincia": "Huesca",
+  "lat": 42.1401,
+  "lon": -0.4089
+ },
+ {
+  "capital": "Palma",
+  "provincia": "Illes Balears",
+  "lat": 39.5696,
+  "lon": 2.6502,
+  "isla": "baleares"
+ },
+ {
+  "capital": "Jaén",
+  "provincia": "Jaén",
+  "lat": 37.7796,
+  "lon": -3.7849
+ },
+ {
+  "capital": "Logroño",
+  "provincia": "La Rioja",
+  "lat": 42.4627,
+  "lon": -2.445
+ },
+ {
+  "capital": "Las Palmas de Gran Canaria",
+  "provincia": "Las Palmas",
+  "lat": 28.1235,
+  "lon": -15.4363,
+  "isla": "canarias"
+ },
+ {
+  "capital": "León",
+  "provincia": "León",
+  "lat": 42.5987,
+  "lon": -5.5671
+ },
+ {
+  "capital": "Lleida",
+  "provincia": "Lleida",
+  "lat": 41.6176,
+  "lon": 0.62
+ },
+ {
+  "capital": "Lugo",
+  "provincia": "Lugo",
+  "lat": 43.0097,
+  "lon": -7.5568
+ },
+ {
+  "capital": "Madrid",
+  "provincia": "Madrid",
+  "lat": 40.4168,
+  "lon": -3.7038
+ },
+ {
+  "capital": "Málaga",
+  "provincia": "Málaga",
+  "lat": 36.7213,
+  "lon": -4.4214
+ },
+ {
+  "capital": "Murcia",
+  "provincia": "Murcia",
+  "lat": 37.9922,
+  "lon": -1.1307
+ },
+ {
+  "capital": "Pamplona",
+  "provincia": "Navarra",
+  "lat": 42.8125,
+  "lon": -1.6458
+ },
+ {
+  "capital": "Ourense",
+  "provincia": "Ourense",
+  "lat": 42.3358,
+  "lon": -7.8639
+ },
+ {
+  "capital": "Palencia",
+  "provincia": "Palencia",
+  "lat": 42.0095,
+  "lon": -4.5288
+ },
+ {
+  "capital": "Pontevedra",
+  "provincia": "Pontevedra",
+  "lat": 42.431,
+  "lon": -8.6444
+ },
+ {
+  "capital": "Salamanca",
+  "provincia": "Salamanca",
+  "lat": 40.9701,
+  "lon": -5.6635
+ },
+ {
+  "capital": "Santa Cruz de Tenerife",
+  "provincia": "Santa Cruz de Tenerife",
+  "lat": 28.4636,
+  "lon": -16.2518,
+  "isla": "canarias"
+ },
+ {
+  "capital": "Segovia",
+  "provincia": "Segovia",
+  "lat": 40.9429,
+  "lon": -4.1088
+ },
+ {
+  "capital": "Sevilla",
+  "provincia": "Sevilla",
+  "lat": 37.3891,
+  "lon": -5.9845
+ },
+ {
+  "capital": "Soria",
+  "provincia": "Soria",
+  "lat": 41.7666,
+  "lon": -2.479
+ },
+ {
+  "capital": "Tarragona",
+  "provincia": "Tarragona",
+  "lat": 41.1189,
+  "lon": 1.2445
+ },
+ {
+  "capital": "Teruel",
+  "provincia": "Teruel",
+  "lat": 40.3456,
+  "lon": -1.1065
+ },
+ {
+  "capital": "Toledo",
+  "provincia": "Toledo",
+  "lat": 39.8628,
+  "lon": -4.0273
+ },
+ {
+  "capital": "Valencia",
+  "provincia": "Valencia",
+  "lat": 39.4699,
+  "lon": -0.3763
+ },
+ {
+  "capital": "Valladolid",
+  "provincia": "Valladolid",
+  "lat": 41.6523,
+  "lon": -4.7245
+ },
+ {
+  "capital": "Bilbao",
+  "provincia": "Bizkaia",
+  "lat": 43.263,
+  "lon": -2.935
+ },
+ {
+  "capital": "Zamora",
+  "provincia": "Zamora",
+  "lat": 41.5034,
+  "lon": -5.7446
+ },
+ {
+  "capital": "Zaragoza",
+  "provincia": "Zaragoza",
+  "lat": 41.6488,
+  "lon": -0.8891
+ }
+]

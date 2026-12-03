@@ -1,0 +1,402 @@
+[
+  {
+    "categoria": "historia",
+    "titulo": "La Alhambra",
+    "lugar": "Granada",
+    "lat": 37.1761,
+    "lon": -3.5881,
+    "texto": "Ciudad palatina construida sobre todo en los siglos XIII y XIV por la dinastía nazarí, la última que gobernó un reino musulmán en la Península. En 1984 fue declarada Patrimonio Mundial junto al Generalife, y es uno de los monumentos más visitados de España.",
+    "wikipedia": "Alhambra",
+    "foto": ""
+  },
+  {
+    "categoria": "leyendas",
+    "titulo": "La mano y la llave",
+    "lugar": "Puerta de la Justicia, Alhambra",
+    "lat": 37.1747,
+    "lon": -3.5899,
+    "texto": "En el arco exterior de la Puerta de la Justicia hay una mano esculpida y, en el interior, una llave. Cuenta la leyenda que el día en que la mano alcance la llave, la Alhambra se vendrá abajo. Otras versiones dicen que ese día llegará el fin del mundo.",
+    "wikipedia": "Puerta de la Justicia (Alhambra)",
+    "foto": ""
+  },
+  {
+    "categoria": "gastronomia",
+    "titulo": "La tapa que no se paga",
+    "lugar": "Granada",
+    "lat": 37.1755,
+    "lon": -3.6005,
+    "texto": "En Granada, cada bebida que pides en un bar llega con una tapa gratis, y muchas veces la segunda es distinta de la primera. Es una costumbre muy arraigada: hay quien cena solo a base de rondas por el centro y el Realejo.",
+    "wikipedia": "Tapa (gastronomía)",
+    "foto": ""
+  },
+  {
+    "categoria": "sociologia",
+    "titulo": "Las cuevas del Sacromonte",
+    "lugar": "Granada",
+    "lat": 37.1812,
+    "lon": -3.582,
+    "texto": "En las laderas del Sacromonte vivió durante siglos una comunidad gitana en casas cueva excavadas en la roca. Allí nació la zambra, una forma de fiesta flamenca ligada a las bodas. Las inundaciones de 1963 obligaron a desalojar muchas cuevas y cambiaron el barrio para siempre.",
+    "wikipedia": "Sacromonte",
+    "foto": ""
+  },
+  {
+    "categoria": "geografia",
+    "titulo": "Mulhacén, el techo peninsular",
+    "lugar": "Sierra Nevada · visible desde la A-44",
+    "lat": 37.0533,
+    "lon": -3.3111,
+    "texto": "Con 3.479 metros, el Mulhacén es la montaña más alta de la Península Ibérica. Sus cumbres nevadas se ven desde la autovía al salir de Granada. El nombre viene de Muley Hacén, penúltimo sultán nazarí, que según la tradición fue enterrado en su cima.",
+    "wikipedia": "Mulhacén",
+    "foto": ""
+  },
+  {
+    "categoria": "fauna",
+    "titulo": "Sierra de Huétor",
+    "lugar": "Parque natural",
+    "lat": 37.3,
+    "lon": -3.48,
+    "texto": "Pinares de repoblación, encinas y quejigos cubren este parque natural a pocos kilómetros de la autovía. Es fácil ver ardillas y rastros de jabalí, y en los roquedos crían el águila real y el halcón peregrino. En sus montes nacen arroyos que abastecen a la Vega de Granada.",
+    "wikipedia": "Parque natural de la Sierra de Huétor",
+    "foto": ""
+  },
+  {
+    "categoria": "geografia",
+    "titulo": "El mar de olivos",
+    "lugar": "Provincia de Jaén",
+    "lat": 37.68,
+    "lon": -3.72,
+    "texto": "A partir de aquí el paisaje se vuelve un mosaico casi continuo de olivos plantados en hileras. La provincia de Jaén tiene unos 66 millones de árboles y es el territorio que más aceite de oliva produce en el mundo.",
+    "wikipedia": "Olivar",
+    "foto": ""
+  },
+  {
+    "categoria": "historia",
+    "titulo": "Catedral de Jaén",
+    "lugar": "Jaén",
+    "lat": 37.7651,
+    "lon": -3.7897,
+    "texto": "Obra cumbre del arquitecto Andrés de Vandelvira, se levantó entre los siglos XVI y XVIII y sirvió de modelo para catedrales de Hispanoamérica. Guarda el Santo Rostro, un lienzo que según la tradición es el paño de la Verónica. Se expone a los fieles los viernes.",
+    "wikipedia": "Catedral de la Asunción de Jaén",
+    "foto": ""
+  },
+  {
+    "categoria": "leyendas",
+    "titulo": "El lagarto de la Malena",
+    "lugar": "Jaén",
+    "lat": 37.772,
+    "lon": -3.793,
+    "texto": "Junto al raudal de la Magdalena vivía, dice la leyenda, un lagarto enorme que devoraba a quien se acercaba a beber. En la versión más contada, un preso condenado a muerte se ofreció a matarlo a cambio de su libertad: lo engañó con un cebo relleno de pólvora y el animal reventó.",
+    "wikipedia": "Lagarto de la Malena",
+    "foto": ""
+  },
+  {
+    "categoria": "gastronomia",
+    "titulo": "Aceite y pipirrana",
+    "lugar": "Jaén",
+    "lat": 37.8,
+    "lon": -3.8,
+    "texto": "El aceite de oliva virgen extra de Jaén tiene varias denominaciones de origen, como Sierra Mágina o Sierra de Cazorla, casi siempre de la variedad picual. Un plato para probarlo: la pipirrana jaenera, un majado de tomate, pimiento, ajo y huevo cocido bien regado de aceite.",
+    "wikipedia": "Pipirrana",
+    "foto": ""
+  },
+  {
+    "categoria": "sociologia",
+    "titulo": "La campaña de la aceituna",
+    "lugar": "Campiña de Jaén",
+    "lat": 37.93,
+    "lon": -3.84,
+    "texto": "Entre noviembre y febrero, la recogida de la aceituna moviliza cada año a decenas de miles de jornaleros y temporeros. Durante generaciones ha marcado el calendario de los pueblos: hay familias que organizan las vacaciones escolares y las bodas en torno a la campaña.",
+    "wikipedia": "Aceituna",
+    "foto": ""
+  },
+  {
+    "categoria": "historia",
+    "titulo": "Batalla de Bailén",
+    "lugar": "Bailén",
+    "lat": 38.093,
+    "lon": -3.776,
+    "texto": "El 19 de julio de 1808, el ejército español del general Castaños derrotó a las tropas napoleónicas del general Dupont. Fue la primera vez que un ejército de Napoleón perdía una batalla en campo abierto, y más de 17.000 soldados franceses se rindieron.",
+    "wikipedia": "Batalla de Bailén",
+    "foto": ""
+  },
+  {
+    "categoria": "curiosos",
+    "titulo": "La tierra que se hace ladrillo",
+    "lugar": "Bailén",
+    "lat": 38.105,
+    "lon": -3.765,
+    "texto": "Las arcillas de Bailén alimentan desde hace siglos una industria de ladrillo, teja y cerámica. Al pasar se ven todavía las chimeneas de los hornos. Aquí la A-44 termina y empalma con la A-4, la carretera que viene desde Madrid.",
+    "wikipedia": "Bailén",
+    "foto": ""
+  },
+  {
+    "categoria": "fauna",
+    "titulo": "El lince ibérico",
+    "lugar": "Sierra de Andújar · a 25 km",
+    "lat": 38.25,
+    "lon": -4.05,
+    "texto": "Las sierras de Andújar y Cardeña son uno de los grandes refugios del lince ibérico, el felino más amenazado del mundo a comienzos de este siglo. En 2002 quedaban menos de 100 ejemplares. Gracias a la cría en cautividad y a las reintroducciones, en 2023 se superaron los 2.000.",
+    "wikipedia": "Lynx pardinus",
+    "foto": ""
+  },
+  {
+    "categoria": "sociologia",
+    "titulo": "Los colonos de La Carolina",
+    "lugar": "La Carolina",
+    "lat": 38.276,
+    "lon": -3.616,
+    "texto": "En 1767, Carlos III mandó poblar este tramo despoblado del camino real para protegerlo de los bandoleros. Pablo de Olavide trajo a miles de colonos alemanes y flamencos y trazó pueblos nuevos con calles en cuadrícula. El nombre de La Carolina homenajea al rey.",
+    "wikipedia": "La Carolina",
+    "foto": ""
+  },
+  {
+    "categoria": "historia",
+    "titulo": "Las Navas de Tolosa",
+    "lugar": "Santa Elena",
+    "lat": 38.308,
+    "lon": -3.585,
+    "texto": "El 16 de julio de 1212, los reyes de Castilla, Navarra y Aragón vencieron aquí al ejército almohade. La batalla abrió el valle del Guadalquivir a los reinos cristianos. Según la tradición, las cadenas del escudo de Navarra son las que rompió Sancho VII en la tienda del califa.",
+    "wikipedia": "Batalla de Las Navas de Tolosa",
+    "foto": ""
+  },
+  {
+    "categoria": "leyendas",
+    "titulo": "Bandoleros de Sierra Morena",
+    "lugar": "Camino real de Andalucía",
+    "lat": 38.33,
+    "lon": -3.545,
+    "texto": "Durante siglos, este paso fue territorio de bandoleros que asaltaban diligencias. El más famoso, José María «el Tempranillo», se convirtió en leyenda romántica. Se le atribuye la frase «el rey manda en España, pero en la sierra mando yo».",
+    "wikipedia": "José María el Tempranillo",
+    "foto": ""
+  },
+  {
+    "categoria": "geografia",
+    "titulo": "Desfiladero de Despeñaperros",
+    "lugar": "Paso de Sierra Morena",
+    "lat": 38.395,
+    "lon": -3.515,
+    "texto": "Durante siglos fue la puerta natural entre la Meseta y Andalucía. El río ha excavado un cañón entre paredes de cuarcita: la formación de Los Órganos, con estratos casi verticales, se ve desde la autovía. Hoy la A-4 lo cruza con túneles y viaductos.",
+    "wikipedia": "Desfiladero de Despeñaperros",
+    "foto": ""
+  },
+  {
+    "categoria": "leyendas",
+    "titulo": "¿Por qué «Despeñaperros»?",
+    "lugar": "Despeñaperros",
+    "lat": 38.41,
+    "lon": -3.5,
+    "texto": "La explicación popular dice que, tras la batalla de las Navas de Tolosa, los cristianos despeñaron por estos barrancos a los vencidos, a los que llamaban «perros». Los historiadores no han encontrado pruebas, pero el nombre ha quedado unido a la historia.",
+    "wikipedia": "Parque natural de Despeñaperros",
+    "foto": ""
+  },
+  {
+    "categoria": "historia",
+    "titulo": "Santuario de Collado de los Jardines",
+    "lugar": "Despeñaperros",
+    "lat": 38.385,
+    "lon": -3.485,
+    "texto": "En este collado hubo un santuario ibérico al que durante siglos acudieron peregrinos. Se han encontrado miles de exvotos de bronce: figurillas de guerreros, mujeres y animales que se ofrecían a la divinidad. Junto a él está la Cueva de los Muñecos.",
+    "wikipedia": "Collado de los Jardines",
+    "foto": ""
+  },
+  {
+    "categoria": "gastronomia",
+    "titulo": "Vino de Valdepeñas",
+    "lugar": "Valdepeñas",
+    "lat": 38.762,
+    "lon": -3.385,
+    "texto": "Valdepeñas tiene una de las denominaciones de origen de vino más antiguas de España, reconocida en 1932. Su uva estrella es la tempranillo, que aquí se llama cencibel. Muchas casas del pueblo conservan cuevas bodega bajo el suelo.",
+    "wikipedia": "Valdepeñas (Ciudad Real)",
+    "foto": ""
+  },
+  {
+    "categoria": "curiosos",
+    "titulo": "El 6 de junio de 1808",
+    "lugar": "Valdepeñas",
+    "lat": 38.77,
+    "lon": -3.395,
+    "texto": "Poco antes de Bailén, los vecinos de Valdepeñas cortaron el paso a una columna francesa que bajaba hacia Andalucía. La lucha se libró calle a calle y entre los nombres que recuerda el pueblo está el de Juana la Galana, una vecina convertida en heroína local.",
+    "wikipedia": "Juana la Galana",
+    "foto": ""
+  },
+  {
+    "categoria": "geografia",
+    "titulo": "Lagunas de Ruidera",
+    "lugar": "Parque natural · a 45 km",
+    "lat": 38.94,
+    "lon": -2.86,
+    "texto": "Una cadena de quince lagunas escalonadas, unidas por saltos de agua y barreras de toba calcárea, en plena llanura manchega. Cervantes situó cerca la Cueva de Montesinos, donde Don Quijote vive uno de sus episodios más fantásticos.",
+    "wikipedia": "Parque natural de las Lagunas de Ruidera",
+    "foto": ""
+  },
+  {
+    "categoria": "fauna",
+    "titulo": "Tablas de Daimiel",
+    "lugar": "Parque nacional · a 25 km",
+    "lat": 39.135,
+    "lon": -3.69,
+    "texto": "Uno de los últimos humedales de su tipo en Europa, donde se encuentran el Guadiana y el Cigüela. Es parada de miles de aves acuáticas: patos colorados, garzas, fochas y somormujos. La sobreexplotación del acuífero lo ha dejado casi seco en varias ocasiones.",
+    "wikipedia": "Parque nacional de las Tablas de Daimiel",
+    "foto": ""
+  },
+  {
+    "categoria": "curiosos",
+    "titulo": "La venta de Don Quijote",
+    "lugar": "Puerto Lápice",
+    "lat": 39.325,
+    "lon": -3.48,
+    "texto": "Cervantes menciona Puerto Lápice en el Quijote, y la tradición sitúa aquí la venta donde el hidalgo fue armado caballero por el ventero. Hoy el pueblo conserva una venta de estilo manchego dedicada al personaje.",
+    "wikipedia": "Puerto Lápice",
+    "foto": ""
+  },
+  {
+    "categoria": "curiosos",
+    "titulo": "Los gigantes de Consuegra",
+    "lugar": "Cerro Calderico · a 8 km",
+    "lat": 39.45,
+    "lon": -3.608,
+    "texto": "Doce molinos de viento se alinean en la cresta del cerro Calderico junto a un castillo medieval. Son la imagen más reconocible de La Mancha y los «gigantes» con los que Don Quijote creyó luchar.",
+    "wikipedia": "Consuegra",
+    "foto": ""
+  },
+  {
+    "categoria": "gastronomia",
+    "titulo": "El oro rojo de La Mancha",
+    "lugar": "Consuegra",
+    "lat": 39.462,
+    "lon": -3.608,
+    "texto": "El azafrán de La Mancha tiene denominación de origen protegida. Para obtener un solo gramo hacen falta más de 150 flores, cuyos estigmas se separan a mano. A finales de octubre, Consuegra celebra la Fiesta de la Rosa del Azafrán.",
+    "wikipedia": "Azafrán de La Mancha",
+    "foto": ""
+  },
+  {
+    "categoria": "gastronomia",
+    "titulo": "Queso manchego",
+    "lugar": "Madridejos",
+    "lat": 39.468,
+    "lon": -3.532,
+    "texto": "Se elabora solo con leche de oveja de raza manchega. Las marcas en zigzag de su corteza recuerdan los antiguos moldes de esparto trenzado, llamados pleitas. Su denominación de origen abarca pueblos de cuatro provincias.",
+    "wikipedia": "Queso manchego",
+    "foto": ""
+  },
+  {
+    "categoria": "fauna",
+    "titulo": "Las aves de la estepa",
+    "lugar": "La Mancha Norte",
+    "lat": 39.62,
+    "lon": -3.43,
+    "texto": "Estos campos de cereal que parecen vacíos son el hogar de aves esteparias protegidas, como la avutarda, una de las aves voladoras más pesadas del mundo, el sisón y la ganga. La zona está protegida como espacio de especial interés para las aves.",
+    "wikipedia": "Otis tarda",
+    "foto": ""
+  },
+  {
+    "categoria": "historia",
+    "titulo": "Plaza Mayor de Tembleque",
+    "lugar": "Tembleque",
+    "lat": 39.695,
+    "lon": -3.504,
+    "texto": "Construida en el siglo XVII, está rodeada de galerías de madera de dos pisos. Era a la vez plaza de reunión y plaza de toros: los vecinos veían los festejos desde los corredores.",
+    "wikipedia": "Tembleque",
+    "foto": ""
+  },
+  {
+    "categoria": "sociologia",
+    "titulo": "Del campo a Madrid",
+    "lugar": "La Mancha",
+    "lat": 39.85,
+    "lon": -3.49,
+    "texto": "Entre los años cincuenta y setenta, cientos de miles de manchegos dejaron los pueblos para trabajar en Madrid. Muchos hicieron este mismo trayecto en autobús o en tren. Por eso, en Madrid es habitual tener un pueblo en La Mancha al que se vuelve en verano y en fiestas.",
+    "wikipedia": "Éxodo rural",
+    "foto": ""
+  },
+  {
+    "categoria": "historia",
+    "titulo": "Aranjuez, sitio real",
+    "lugar": "Aranjuez",
+    "lat": 40.0365,
+    "lon": -3.6086,
+    "texto": "Los reyes pasaban aquí la primavera desde el siglo XVI. En marzo de 1808 estalló el Motín de Aranjuez, que obligó a Carlos IV a abdicar en su hijo Fernando VII. Su paisaje de palacios, jardines y huertas es Patrimonio Mundial desde 2001.",
+    "wikipedia": "Palacio Real de Aranjuez",
+    "foto": ""
+  },
+  {
+    "categoria": "geografia",
+    "titulo": "El Tajo en Aranjuez",
+    "lugar": "Aranjuez",
+    "lat": 40.033,
+    "lon": -3.595,
+    "texto": "El Tajo, el río más largo de la Península, pasa junto al palacio y riega las huertas que dieron fama a los espárragos y las fresas de Aranjuez. Desde aquí sigue hacia Toledo y Portugal, donde desemboca en Lisboa.",
+    "wikipedia": "Tajo",
+    "foto": ""
+  },
+  {
+    "categoria": "curiosos",
+    "titulo": "El Tren de la Fresa",
+    "lugar": "Aranjuez",
+    "lat": 40.04,
+    "lon": -3.62,
+    "texto": "El ferrocarril Madrid–Aranjuez se inauguró en 1851 y fue el segundo de la Península. Hoy un tren histórico con vagones de madera recrea el viaje, y las azafatas reparten fresas a los viajeros.",
+    "wikipedia": "Tren de la Fresa",
+    "foto": ""
+  },
+  {
+    "categoria": "fauna",
+    "titulo": "Parque Regional del Sureste",
+    "lugar": "Vegas del Jarama",
+    "lat": 40.27,
+    "lon": -3.55,
+    "texto": "Entre cortados de yeso y lagunas formadas en antiguas graveras crían el halcón peregrino y el búho real. Es un refugio de fauna a un paso de la mayor área metropolitana de España.",
+    "wikipedia": "Parque regional del Sureste",
+    "foto": ""
+  },
+  {
+    "categoria": "curiosos",
+    "titulo": "El centro de la Península",
+    "lugar": "Cerro de los Ángeles, Getafe",
+    "lat": 40.305,
+    "lon": -3.687,
+    "texto": "Este cerro se considera tradicionalmente el centro geográfico de la Península Ibérica. En la cima está el monumento al Sagrado Corazón, que se ve desde la autovía al entrar en Madrid.",
+    "wikipedia": "Cerro de los Ángeles",
+    "foto": ""
+  },
+  {
+    "categoria": "sociologia",
+    "titulo": "Getafe y el cinturón sur",
+    "lugar": "Getafe",
+    "lat": 40.308,
+    "lon": -3.73,
+    "texto": "A principios del siglo XX, Getafe era un pueblo agrícola. La fábrica de aviones CASA, fundada aquí en 1923, y la llegada de industrias y trabajadores de toda España lo convirtieron en una ciudad de más de 180.000 habitantes.",
+    "wikipedia": "Getafe",
+    "foto": ""
+  },
+  {
+    "categoria": "leyendas",
+    "titulo": "El fantasma del Palacio de Linares",
+    "lugar": "Madrid",
+    "lat": 40.4196,
+    "lon": -3.6927,
+    "texto": "Según la leyenda, los marqueses de Linares descubrieron tras casarse que eran hermanastros, y su hija Raimunda fue escondida y murió en el palacio. Hay quien asegura haber oído su voz entre sus paredes. Hoy el edificio es la Casa de América.",
+    "wikipedia": "Palacio de Linares",
+    "foto": ""
+  },
+  {
+    "categoria": "gastronomia",
+    "titulo": "Cocido y bocata de calamares",
+    "lugar": "Madrid",
+    "lat": 40.4155,
+    "lon": -3.7074,
+    "texto": "El cocido madrileño se sirve en tres vuelcos: primero la sopa, luego los garbanzos con verduras y al final las carnes. Y alrededor de la Plaza Mayor, el bocadillo de calamares es una institución, curiosamente en una ciudad sin mar.",
+    "wikipedia": "Cocido madrileño",
+    "foto": ""
+  },
+  {
+    "categoria": "curiosos",
+    "titulo": "Kilómetro cero",
+    "lugar": "Puerta del Sol, Madrid",
+    "lat": 40.4166,
+    "lon": -3.7036,
+    "texto": "Una placa en el suelo de la Puerta del Sol marca el origen de las carreteras radiales de España. Los puntos kilométricos de la A-4 que has ido viendo desde Bailén cuentan la distancia hasta aquí. Has llegado al kilómetro cero.",
+    "wikipedia": "Puerta del Sol",
+    "foto": ""
+  }
+]
